@@ -8,6 +8,7 @@ This project addresses the limitations of spatial-only deepfake detectors by int
 
 ✅ Hybrid CNN + LSTM architecture
 
+
 👁️ Physiological signal-based detection (Eye Blinking)
 
 ⏱️ Spatio-temporal feature fusion
