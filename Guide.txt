@@ -100,3 +100,10 @@ uvicorn main:app --reload
 
 Frontend run
 npm run dev
+
+
+python validate_model.py --real-dir data/real --fake-dir data/fake --model models/classifier.pkl
+
+
+when 500 - 1000 video
+python train.py --real-dir data/real --fake-dir data/fake --model-type xgboost --clear-cache
